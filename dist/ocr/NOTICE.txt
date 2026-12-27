@@ -1,0 +1,5 @@
+Jaccore Lens includes Tesseract.js 6.0.1, Tesseract.js-core 6.0.0 and compressed 4.0.0_best_int language models from @tesseract.js-data (English, Spanish, French, German, Italian, Portuguese).
+See TESSERACT-LICENSE.md and LICENSE for Apache 2.0 licensing and bundled third-party notices.
+Tesseract.js: https://github.com/naptha/tesseract.js
+Tesseract core: https://github.com/naptha/tesseract.js-core
+Trained data: https://github.com/tesseract-ocr/tessdata_best
